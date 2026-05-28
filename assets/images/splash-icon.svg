@@ -1,0 +1,33 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="400" fill="#000000"/>
+  
+  <!-- Car Icon - Modern Design -->
+  <g transform="translate(100, 100)">
+    <!-- Car Body -->
+    <path d="M50 120 L50 100 C50 85 65 70 80 70 L120 70 C135 70 150 85 150 100 L150 120 L160 120 C165 120 170 125 170 130 L170 150 C170 155 165 160 160 160 L150 160 L150 170 C150 175 145 180 140 180 L130 180 C125 180 120 175 120 170 L120 160 L80 160 L80 170 C80 175 75 180 70 180 L60 180 C55 180 50 175 50 170 L50 160 L40 160 C35 160 30 155 30 150 L30 130 C30 125 35 120 40 120 L50 120 Z" fill="#FFFFFF"/>
+    
+    <!-- Windows -->
+    <path d="M55 100 L55 85 C55 75 65 70 75 70 L125 70 C135 70 145 75 145 85 L145 100 L55 100 Z" fill="#000000"/>
+    
+    <!-- Wheels -->
+    <circle cx="65" cy="160" r="20" fill="#000000"/>
+    <circle cx="65" cy="160" r="12" fill="#FFFFFF"/>
+    <circle cx="135" cy="160" r="20" fill="#000000"/>
+    <circle cx="135" cy="160" r="12" fill="#FFFFFF"/>
+    
+    <!-- Headlights -->
+    <rect x="35" y="125" width="15" height="8" rx="2" fill="#06C167"/>
+    <rect x="150" y="125" width="15" height="8" rx="2" fill="#06C167"/>
+  </g>
+  
+  <!-- Uber-style text -->
+  <text x="200" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#FFFFFF">UBER</text>
+  <text x="200" y="310" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#FFFFFF">Clon</text>
+  
+  <!-- Decorative elements -->
+  <circle cx="50" cy="50" r="3" fill="#06C167"/>
+  <circle cx="350" cy="50" r="3" fill="#06C167"/>
+  <circle cx="50" cy="350" r="3" fill="#06C167"/>
+  <circle cx="350" cy="350" r="3" fill="#06C167"/>
+</svg>
